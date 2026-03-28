@@ -1,4 +1,4 @@
-# C++ OpenGL: Kostka Mengera i Czworościan Sierpińskiego
+# C++ OpenGL: Kostka Mengera
 
 Zrealizowany w C++ za pomocą OpenGL projekt, którego głównym celem jest generowanie oraz przestrzenne renderowanie popularnej bryły fraktalnej (Kostka Mengera)
 
